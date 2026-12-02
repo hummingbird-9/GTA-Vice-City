@@ -191,6 +191,22 @@
           </div>
           <details id="more-options" class="userdata-panel">
             <summary><h2>More options</h2></summary>
+            <div class="config-option" id="config-all-threads-option" aria-disabled="true">
+              <label for="config-all-threads">
+                <input
+                  type="checkbox"
+                  id="config-all-threads"
+                  disabled
+                  aria-describedby="config-all-threads-help"
+                />
+                <span>Use all available CPU threads (experimental)</span>
+              </label>
+              <p class="userdata-note" id="config-all-threads-help">
+                Unavailable in this build: the included WebAssembly engine is single-threaded.
+                A pthread-enabled engine is required before this setting can be enabled.
+                It stays off by default.
+              </p>
+            </div>
             <button id="reset-files-btn" class="reset-btn" type="button" data-i18n="setup.resetFiles">Delete game</button>
             <details id="saves-panel" class="userdata-panel">
             <summary><h2 data-i18n="saves.title">Saves</h2></summary>
